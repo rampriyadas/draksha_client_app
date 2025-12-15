@@ -1,0 +1,16 @@
+C:\Users\Ram\Desktop\Test\Test\bin\Debug\net8.0-windows\Test.exe
+C:\Users\Ram\Desktop\Test\Test\bin\Debug\net8.0-windows\Test.deps.json
+C:\Users\Ram\Desktop\Test\Test\bin\Debug\net8.0-windows\Test.runtimeconfig.json
+C:\Users\Ram\Desktop\Test\Test\bin\Debug\net8.0-windows\Test.dll
+C:\Users\Ram\Desktop\Test\Test\bin\Debug\net8.0-windows\Test.pdb
+C:\Users\Ram\Desktop\Test\Test\obj\Debug\net8.0-windows\Test.csproj.GenerateResource.cache
+C:\Users\Ram\Desktop\Test\Test\obj\Debug\net8.0-windows\Test.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ram\Desktop\Test\Test\obj\Debug\net8.0-windows\Test.AssemblyInfoInputs.cache
+C:\Users\Ram\Desktop\Test\Test\obj\Debug\net8.0-windows\Test.AssemblyInfo.cs
+C:\Users\Ram\Desktop\Test\Test\obj\Debug\net8.0-windows\Test.csproj.CoreCompileInputs.cache
+C:\Users\Ram\Desktop\Test\Test\obj\Debug\net8.0-windows\Test.dll
+C:\Users\Ram\Desktop\Test\Test\obj\Debug\net8.0-windows\refint\Test.dll
+C:\Users\Ram\Desktop\Test\Test\obj\Debug\net8.0-windows\Test.pdb
+C:\Users\Ram\Desktop\Test\Test\obj\Debug\net8.0-windows\Test.genruntimeconfig.cache
+C:\Users\Ram\Desktop\Test\Test\obj\Debug\net8.0-windows\ref\Test.dll
+C:\Users\Ram\Desktop\test\Test\obj\Debug\net8.0-windows\Test.LoginForm.resources
